@@ -206,7 +206,7 @@
     "typescript": "3.7.3",
     "unfetch": "4.1.0",
     "unistore": "3.4.1",
-    "webpack-dev-middleware": "3.7.0",
+    "webpack-dev-middleware": "7.4.6",
     "webpack-hot-middleware": "2.25.0"
   },
   "engines": {
